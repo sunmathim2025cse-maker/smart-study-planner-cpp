@@ -1,2 +1,11 @@
 # smart-study-planner-cpp
-A Simple C++ console application to manage and track study tasks
+A Simple C++ console applicationto manage and track study tasks
+**Features :**
+- Add tasks
+- View tasks
+- Mark tasks completed
+**Concepts Used :** 
+- Struct
+- Vector
+- Functions
+- Loops
